@@ -17,8 +17,8 @@ int main()
     show(-1);
     show(127);
     show(-128);
-    show(-127);
-    show(0)
+    show(-127); // 110000000
+    show(0); // 00000000
     return 0;
 }
 

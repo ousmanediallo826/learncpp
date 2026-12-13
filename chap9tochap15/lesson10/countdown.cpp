@@ -49,4 +49,4 @@ int main()
      std::cout << sumTo(1) << '\n';
      std::cout << sumTo(0) << '\n';
     return 0;
-}
+} 

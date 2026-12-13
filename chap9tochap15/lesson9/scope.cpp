@@ -13,6 +13,6 @@ int main()
     }
 
     std::cout << "outer: apples= " << apples << '\n';
-    std::cout << bananas;
+    //std::cout << bananas;
     return 0;
 }

@@ -14,9 +14,9 @@ int main()
     constexpr int secondsPerDay { 24 * secondsPerHour };
 
 
-    constexpr int userValue{ getInput() };
+    // constexpr int userValue{ getInput() };
      std::cout << "seconds per day: " << secondsPerDay << '\n';
-     std::cout << userValue << " hours = " << userValue * secondsPerHour << " seconds\n";
+    //  std::cout << userValue << " hours = " << userValue * secondsPerHour << " seconds\n";
 
     //  userValue = 5;
 

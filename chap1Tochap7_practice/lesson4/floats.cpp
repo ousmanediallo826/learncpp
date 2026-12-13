@@ -13,7 +13,7 @@ int main()
     std::cout << "0.1 as double: " << d << '\n';
 
 
-    float double{  16777216.0f };
+    float big{  16777216.0f };
     std::cout << "16777216 + 1 as float: " << big + 1.0f << '\n';
 
     double zero{ 0.0 };
