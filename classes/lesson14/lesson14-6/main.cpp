@@ -29,7 +29,7 @@ class Nozzle
 
 int main()
 {
-    Nozzle n{ "NZ-4471" };
+    Nozzle n{  };
     n.setTargetC(200.5);
 std::cout << n.getTargetC();
 }

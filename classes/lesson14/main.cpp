@@ -15,7 +15,7 @@ class Motor
         int getSpeed() const 
 
         {
-            speedPercent = 0;
+            // speedPercent = 0;
             return speedPercent;
         }
 
